@@ -1,16 +1,16 @@
 body{
-    background-color: #blue sky;
+    background-color: #blue;
 }
 
 header {
-    background-color: #purple;
-    color: #yellow;
+    background-color: #brown;
+    color: #lime;
     text-align: center;
     padding: 15px 20px;
 }
 
 #menuPrincipal {
-    background-color: #444;
+    background-color: #mint;
 }
 
 #menuPrincipal ul {
@@ -22,7 +22,7 @@ header {
 #menuPrincipal ul li {
     display: inline;
     margin: 0px 15px;
-    border-color: red yellow green transparent;
+    border-color: blue red green transparent;
     border-style: dotted;
     border-radius: 30px;
     text-align: center;
@@ -30,29 +30,29 @@ header {
 
 a {
     text-decoration: none;
-    color: #fff;
+    color: #gold;
     padding: 10px 20px;
     font-family: serif;
 }
 
 a:hover {
-    background-color: #fff;
-    color: #000;
+    background-color: #pink;
+    color: #burgundy;
 }
 
 h1 {
-    background-color: #333;
-    color: #fff;
+    background-color: #mint;
+    color: #orange;
     margin-bottom: 0px 0px 15px 0px;
     font-size: 1.2rem;
     font-weight: bolder;
 }
 
 h2 {
-    background-color: #333;
-    color: #fff;
+    background-color: #123;
+    color: #f04;
     padding: 10px;
-    text-shadow: red 0 -2px;
+    text-shadow: white 0 -2px;
 }
 
 article {
@@ -72,7 +72,7 @@ footer {
 
 /* Estilos para la barra de navegación */
 #menuPrincipal {
-    background-color: #444;
+    background-color: #1d0;
 }
 
 .textoRojo {
