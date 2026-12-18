@@ -22,7 +22,7 @@ body {
 /* CABECERA */
 header:not(.banner) {
     background-color: #333;
-    color: lime;
+    color: grey;
     text-align: center;
     padding: 15px 20px;
 }
@@ -37,7 +37,7 @@ header:not(.banner) {
 
 /* MENU */
 #menuPrincipal {
-    background-color: #222;
+    background-color: #grey;
 }
 
 #menuPrincipal ul {
@@ -55,9 +55,9 @@ header:not(.banner) {
 
 a {
     text-decoration: none;
-    color: gold;
+    color: blue;
     padding: 10px 20px;
-    font-family: serif;
+    font-family: Antonio;
     display: inline-block;
 }
 
@@ -105,7 +105,7 @@ footer {
     display: inline;
     margin: 0px 15px;
     border-color: blue red green transparent;
-    border-style: lines;
+    border-style: outset;
     border-radius: 30px;
     text-align: center;
 }
@@ -138,8 +138,8 @@ h2 {
 }
 
 article {
-    border: 1px solid #ccc;
-    background-color: #fff;
+    border: 1px solid #white;
+    background-color: #;
     margin-bottom: 10px;
     Padding: 10px;
 }
