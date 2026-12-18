@@ -10,7 +10,7 @@ header {
 }
 
 #menuPrincipal {
-    background-color: #mint;
+    background-color: #grey;
 }
 
 #menuPrincipal ul {
@@ -23,7 +23,7 @@ header {
     display: inline;
     margin: 0px 15px;
     border-color: blue red green transparent;
-    border-style: dotted;
+    border-style: lines;
     border-radius: 30px;
     text-align: center;
 }
