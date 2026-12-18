@@ -100,12 +100,33 @@ footer {
 
 
 #menuPrincipal ul li {
-    display: inline;
+    display: inline-block;
     margin: 0px 15px;
     border-color: blue red green transparent;
-    border-style: outset;
+    border-style: solid;
+    border-width: 2px;
     border-radius: 30px;
     text-align: center;
+}
+
+/* Nintendo */
+#menuPrincipal ul li:nth-child(1) a {
+    background-color: #e60012;
+}
+
+/* PlayStation */
+#menuPrincipal ul li:nth-child(2) a {
+    background-color: #003791;
+}
+
+/* Xbox */
+#menuPrincipal ul li:nth-child(3) a {
+    background-color: #107c10;
+}
+
+/* Sega */
+#menuPrincipal ul li:nth-child(4) a {
+    background-color: #0089cf;
 }
 
 a {
