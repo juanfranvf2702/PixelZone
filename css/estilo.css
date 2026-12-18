@@ -1,1 +1,160 @@
 
+body {
+    background-color: #blue;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    overflow: hidden;
+    padding: 0;
+    background: none;
+}
+
+.banner img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* CABECERA */
+header:not(.banner) {
+    background-color: #333;
+    color: grey;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+#titulo {
+    background-color: #333;
+    color: orange;
+    margin: 0 0 15px 0;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+/* MENU */
+#menuPrincipal {
+    background-color: #grey;
+}
+
+#menuPrincipal ul {
+    list-style: none;
+    padding: 15px 0;
+    text-align: center;
+}
+
+#menuPrincipal ul li {
+    display: inline-block;
+    margin: 0 15px;
+    border: 2px solid #00aaff;
+    border-radius: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+    padding: 10px 20px;
+    font-family: Antonio;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #ff00aa;
+    color: white;
+    border-radius: 30px;
+}
+
+/* TITULOS */
+h2 {
+    background-color: #123;
+    color: #f04;
+    padding: 10px;
+    text-shadow: white 0 -2px;
+}
+
+.tituloSeccion {
+    text-align: center;
+}
+
+/* ARTICULOS */
+article {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.textoRojo {
+    color: red;
+}
+
+
+#menuPrincipal ul li {
+    display: inline;
+    margin: 0px 15px;
+    border-color: blue red green transparent;
+    border-style: outset;
+    border-radius: 30px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #gold;
+    padding: 10px 20px;
+    font-family: serif;
+}
+
+a:hover {
+    background-color: #pink;
+    color: #burgundy;
+}
+
+h1 {
+    background-color: #mint;
+    color: #orange;
+    margin-bottom: 0px 0px 15px 0px;
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+h2 {
+    background-color: #123;
+    color: #f04;
+    padding: 10px;
+    text-shadow: white 0 -2px;
+}
+
+article {
+    border: 1px solid #white;
+    background-color: #;
+    margin-bottom: 10px;
+    Padding: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para la barra de navegación */
+#menuPrincipal {
+    background-color: #1d0;
+}
+
+.textoRojo {
+    color: red;
+}
